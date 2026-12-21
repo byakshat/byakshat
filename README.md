@@ -6,10 +6,6 @@
 
 <img src="./assets/pr-flow.svg" alt="Highlighted merged pull requests in Meshery, Layer5, Jaeger UI and CircuitVerse" width="100%" />
 
-<img src="./assets/projects.svg" alt="Projects: Paytm Wallet, MegaBlog, Journey to Mars" width="100%" />
-
-<img src="./assets/contributions.svg" alt="823 contributions in the last year" width="100%" />
-
 </div>
 
 ## Open source
@@ -52,8 +48,8 @@ Also contributing to **cBioPortal** and **DataLoom (C2SI)**.
 ## Live stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=akshatsinghai6682-sketch&show_icons=true&bg_color=050d0b&title_color=eafff6&text_color=8dffd0&icon_color=2fe6a0&border_color=2fe6a0" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshatsinghai6682-sketch&layout=compact&bg_color=050d0b&title_color=eafff6&text_color=8dffd0&border_color=2fe6a0" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=akshatsinghai6682-sketch&show_icons=true&hide_rank=true&bg_color=050d0b&title_color=eafff6&text_color=8dffd0&icon_color=2fe6a0&border_color=2fe6a0" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshatsinghai6682-sketch&layout=compact&hide=python,plpgsql&bg_color=050d0b&title_color=eafff6&text_color=8dffd0&border_color=2fe6a0" alt="Top languages" />
 </p>
 
 <p align="center">
