@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 330" width="840" height="330" role="img" aria-label="Profile scan: Akshat Singhai, web developer and open source contributor. Merged work in Layer5, Meshery, Jaeger UI and CircuitVerse">
+<style>
+    text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#8dffd0}
+    .h{font-size:17px;font-weight:700;fill:#eafff6}
+    .k{fill:#3f8f74;font-size:13px} .v{font-size:13px} .a{font-size:13px;fill:#2fe6a0}
+    .s{font-size:11px;fill:#3f8f74}
+    
+    .r{opacity:0;animation:in .45s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+    .scan{animation:sweep 5s linear infinite}
+    @keyframes sweep{0%{transform:translateY(0);opacity:0}8%{opacity:.5}92%{opacity:.5}100%{transform:translateY(232px);opacity:0}}
+    .cur{animation:blink 1s steps(2) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.r{opacity:1;animation:none}.scan,.cur{animation:none}}
+    </style>
+<rect width="840" height="330" rx="14" fill="#07130f"/>
+<text x="28" y="40" class="h">Profile scan</text>
+<text x="812" y="40" class="s" text-anchor="end">github.com/akshatsinghai6682-sketch</text>
+<rect x="24" y="58" width="388" height="248" rx="10" fill="#0c2019" stroke="#2fe6a0" stroke-width="1.5"/>
+<line x1="24" y1="84" x2="412" y2="84" stroke="#2fe6a0" stroke-opacity=".35"/>
+<rect x="428" y="58" width="388" height="248" rx="10" fill="#0c2019" stroke="#2fe6a0" stroke-width="1.5"/>
+<line x1="428" y1="84" x2="816" y2="84" stroke="#2fe6a0" stroke-opacity=".35"/>
+<text x="38" y="76" class="s">whoami</text>
+<text x="442" y="76" class="s">details</text>
+<g class="r" style="animation-delay:0.20s"><rect x="57" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="66" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="75" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="48" y="121" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="84" y="121" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="48" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="57" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="66" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="75" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="84" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="48" y="139" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="84" y="139" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="48" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="84" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/></g>
+<g class="r" style="animation-delay:0.34s"><rect x="106" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="142" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="106" y="121" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="133" y="121" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="106" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="115" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="124" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="106" y="139" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="133" y="139" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="106" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="142" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/></g>
+<g class="r" style="animation-delay:0.48s"><rect x="173" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="182" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="191" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="200" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="164" y="121" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="173" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="182" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="191" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="200" y="139" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="164" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="173" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="182" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="191" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/></g>
+<g class="r" style="animation-delay:0.62s"><rect x="222" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="258" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="222" y="121" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="258" y="121" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="222" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="231" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="240" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="249" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="258" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="222" y="139" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="258" y="139" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="222" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="258" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/></g>
+<g class="r" style="animation-delay:0.76s"><rect x="289" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="298" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="307" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="280" y="121" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="316" y="121" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="280" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="289" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="298" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="307" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="316" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="280" y="139" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="316" y="139" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="280" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="316" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/></g>
+<g class="r" style="animation-delay:0.90s"><rect x="338" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="347" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="356" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="365" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="374" y="112" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="356" y="121" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="356" y="130" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="356" y="139" width="8" height="8" rx="1.5" fill="#2fe6a0"/><rect x="356" y="148" width="8" height="8" rx="1.5" fill="#2fe6a0"/></g>
+<g class="r" style="animation-delay:1.04s"><text x="46" y="208" class="k">name</text><text x="108" y="208" class="v">Akshat Singhai</text></g>
+<g class="r" style="animation-delay:1.19s"><text x="46" y="232" class="k">role</text><text x="108" y="232" class="v">web developer</text></g>
+<g class="r" style="animation-delay:1.34s"><text x="46" y="256" class="k">oss</text><text x="108" y="256" class="v">open source contributor</text></g>
+<g class="r" style="animation-delay:1.49s"><text x="46" y="280" class="k">based</text><text x="108" y="280" class="v">India</text></g>
+<g class="r" style="animation-delay:1.64s"><text x="450" y="108" class="k">focus</text><text x="526" y="108" class="v">bug fixes, feature additions</text></g>
+<g class="r" style="animation-delay:1.79s"><text x="450" y="131" class="k"></text><text x="526" y="131" class="v">writing tests, backend bug fixes</text></g>
+<g class="r" style="animation-delay:1.94s"><text x="450" y="154" class="k">orgs</text><text x="526" y="154" class="v">Layer5, Meshery</text></g>
+<g class="r" style="animation-delay:2.09s"><text x="450" y="177" class="k"></text><text x="526" y="177" class="v">Jaeger UI, CircuitVerse</text></g>
+<g class="r" style="animation-delay:2.24s"><text x="450" y="200" class="k">also</text><text x="526" y="200" class="v">cBioPortal, DataLoom (C2SI)</text></g>
+<g class="r" style="animation-delay:2.39s"><text x="450" y="223" class="k">frontend</text><text x="526" y="223" class="v">HTML, CSS, JavaScript, TypeScript</text></g>
+<g class="r" style="animation-delay:2.54s"><text x="450" y="246" class="k"></text><text x="526" y="246" class="v">React, Redux, Next.js</text></g>
+<g class="r" style="animation-delay:2.69s"><text x="450" y="269" class="k">backend</text><text x="526" y="269" class="v">Node, Express, PostgreSQL, Prisma</text></g>
+<g class="r" style="animation-delay:2.84s"><text x="450" y="292" class="k">basics</text><text x="526" y="292" class="v">Jekyll, Hugo, Docker<tspan class="cur" fill="#2fe6a0"> _</tspan></text></g>
+<rect class="scan" x="26" y="66" width="788" height="2" fill="#2fe6a0"/>
+</svg>

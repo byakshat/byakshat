@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 840 292" width="840" height="292" role="img" aria-label="Highlighted merged pull requests in Meshery, Layer5, Jaeger UI and CircuitVerse">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="44" x2="796" y1="0" y2="0"><stop offset="0" stop-color="#2fe6a0"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.h{font-size:17px;font-weight:700;fill:#eafff6} .s{font-size:11px;fill:#3f8f74} .o{font-size:12px;font-weight:700;fill:#eafff6} .t{font-size:11px;fill:#8dffd0}
+.main{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.4s ease-out forwards}
+.bp{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .9s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.n{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:none}}
+.lb{opacity:0;animation:fade .5s ease-out forwards} @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.halo{opacity:0;transform-box:fill-box;transform-origin:center;animation:halo 2.4s ease-out infinite}
+@keyframes halo{from{transform:scale(.6);opacity:.8}to{transform:scale(2.8);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}</style>
+<rect width="840" height="292" rx="16" fill="#050d0b"/><rect x="12" y="12" width="816" height="268" rx="11" fill="#0a1a15" stroke="#2fe6a0" stroke-opacity=".8" stroke-width="1.5"/>
+<text x="30" y="42" class="h">Highlights</text>
+<circle cx="644" cy="38" r="5" fill="#2fe6a0"/><text x="654" y="42" class="s" fill="#8dffd0">merged into upstream</text>
+<path class="main" pathLength="1" d="M44 152 H796" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+<path id="m0" class="bp" pathLength="1" d="M56 152 C74 86 158 86 176 152" fill="none" stroke="#2fe6a0" stroke-width="2" style="animation-delay:0.90s"/>
+<circle class="n" cx="56" cy="152" r="4.5" fill="#0a1a15" stroke="#2fe6a0" stroke-width="2" style="animation-delay:0.90s"/>
+<circle class="halo" cx="176" cy="152" r="6" fill="none" stroke="#2fe6a0" stroke-width="1.5" style="animation-delay:2.10s"/>
+<circle class="n" cx="176" cy="152" r="6" fill="#2fe6a0" filter="url(#glow)" style="animation-delay:1.70s"/>
+<circle r="3.5" fill="#eafff6" filter="url(#glow)" opacity="0"><animateMotion dur="2.6s" begin="2.10s" repeatCount="indefinite"><mpath xlink:href="#m0"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.6s" begin="2.10s" repeatCount="indefinite"/></circle>
+<g class="lb" style="animation-delay:1.40s"><text x="116.0" y="76" class="o" text-anchor="middle">meshery.io</text><text x="116.0" y="92" class="t" text-anchor="middle">integrations search</text></g>
+<path id="m1" class="bp" pathLength="1" d="M232 152 C250 86 334 86 352 152" fill="none" stroke="#2fe6a0" stroke-width="2" style="animation-delay:1.18s"/>
+<circle class="n" cx="232" cy="152" r="4.5" fill="#0a1a15" stroke="#2fe6a0" stroke-width="2" style="animation-delay:1.18s"/>
+<circle class="halo" cx="352" cy="152" r="6" fill="none" stroke="#2fe6a0" stroke-width="1.5" style="animation-delay:2.38s"/>
+<circle class="n" cx="352" cy="152" r="6" fill="#2fe6a0" filter="url(#glow)" style="animation-delay:1.98s"/>
+<circle r="3.5" fill="#eafff6" filter="url(#glow)" opacity="0"><animateMotion dur="2.6s" begin="2.38s" repeatCount="indefinite"><mpath xlink:href="#m1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.6s" begin="2.38s" repeatCount="indefinite"/></circle>
+<g class="lb" style="animation-delay:1.68s"><text x="292.0" y="76" class="o" text-anchor="middle">layer5</text><text x="292.0" y="92" class="t" text-anchor="middle">sort dropdown</text></g>
+<path id="m2" class="bp" pathLength="1" d="M408 152 C426 86 510 86 528 152" fill="none" stroke="#2fe6a0" stroke-width="2" style="animation-delay:1.46s"/>
+<circle class="n" cx="408" cy="152" r="4.5" fill="#0a1a15" stroke="#2fe6a0" stroke-width="2" style="animation-delay:1.46s"/>
+<circle class="halo" cx="528" cy="152" r="6" fill="none" stroke="#2fe6a0" stroke-width="1.5" style="animation-delay:2.66s"/>
+<circle class="n" cx="528" cy="152" r="6" fill="#2fe6a0" filter="url(#glow)" style="animation-delay:2.26s"/>
+<circle r="3.5" fill="#eafff6" filter="url(#glow)" opacity="0"><animateMotion dur="2.6s" begin="2.66s" repeatCount="indefinite"><mpath xlink:href="#m2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.6s" begin="2.66s" repeatCount="indefinite"/></circle>
+<g class="lb" style="animation-delay:1.96s"><text x="468.0" y="76" class="o" text-anchor="middle">jaeger-ui</text><text x="468.0" y="92" class="t" text-anchor="middle">ascending sort</text></g>
+<path id="m3" class="bp" pathLength="1" d="M584 152 C602 86 686 86 704 152" fill="none" stroke="#2fe6a0" stroke-width="2" style="animation-delay:1.74s"/>
+<circle class="n" cx="584" cy="152" r="4.5" fill="#0a1a15" stroke="#2fe6a0" stroke-width="2" style="animation-delay:1.74s"/>
+<circle class="halo" cx="704" cy="152" r="6" fill="none" stroke="#2fe6a0" stroke-width="1.5" style="animation-delay:2.94s"/>
+<circle class="n" cx="704" cy="152" r="6" fill="#2fe6a0" filter="url(#glow)" style="animation-delay:2.54s"/>
+<circle r="3.5" fill="#eafff6" filter="url(#glow)" opacity="0"><animateMotion dur="2.6s" begin="2.94s" repeatCount="indefinite"><mpath xlink:href="#m3"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.6s" begin="2.94s" repeatCount="indefinite"/></circle>
+<g class="lb" style="animation-delay:2.24s"><text x="644.0" y="76" class="o" text-anchor="middle">layer5</text><text x="644.0" y="92" class="t" text-anchor="middle">hugo learn converter</text></g>
+<path id="m4" class="bp" pathLength="1" d="M144 152 C162 218 246 218 264 152" fill="none" stroke="#38bdf8" stroke-width="2" style="animation-delay:2.02s"/>
+<circle class="n" cx="144" cy="152" r="4.5" fill="#0a1a15" stroke="#38bdf8" stroke-width="2" style="animation-delay:2.02s"/>
+<circle class="halo" cx="264" cy="152" r="6" fill="none" stroke="#38bdf8" stroke-width="1.5" style="animation-delay:3.22s"/>
+<circle class="n" cx="264" cy="152" r="6" fill="#38bdf8" filter="url(#glow)" style="animation-delay:2.82s"/>
+<circle r="3.5" fill="#eafff6" filter="url(#glow)" opacity="0"><animateMotion dur="2.6s" begin="3.22s" repeatCount="indefinite"><mpath xlink:href="#m4"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.6s" begin="3.22s" repeatCount="indefinite"/></circle>
+<g class="lb" style="animation-delay:2.52s"><text x="204.0" y="224" class="o" text-anchor="middle">meshery docs</text><text x="204.0" y="240" class="t" text-anchor="middle">copy button feedback</text></g>
+<path id="m5" class="bp" pathLength="1" d="M320 152 C338 218 422 218 440 152" fill="none" stroke="#38bdf8" stroke-width="2" style="animation-delay:2.30s"/>
+<circle class="n" cx="320" cy="152" r="4.5" fill="#0a1a15" stroke="#38bdf8" stroke-width="2" style="animation-delay:2.30s"/>
+<circle class="halo" cx="440" cy="152" r="6" fill="none" stroke="#38bdf8" stroke-width="1.5" style="animation-delay:3.50s"/>
+<circle class="n" cx="440" cy="152" r="6" fill="#38bdf8" filter="url(#glow)" style="animation-delay:3.10s"/>
+<circle r="3.5" fill="#eafff6" filter="url(#glow)" opacity="0"><animateMotion dur="2.6s" begin="3.50s" repeatCount="indefinite"><mpath xlink:href="#m5"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.6s" begin="3.50s" repeatCount="indefinite"/></circle>
+<g class="lb" style="animation-delay:2.80s"><text x="380.0" y="224" class="o" text-anchor="middle">layer5</text><text x="380.0" y="240" class="t" text-anchor="middle">filters in the URL</text></g>
+<path id="m6" class="bp" pathLength="1" d="M496 152 C514 218 598 218 616 152" fill="none" stroke="#38bdf8" stroke-width="2" style="animation-delay:2.58s"/>
+<circle class="n" cx="496" cy="152" r="4.5" fill="#0a1a15" stroke="#38bdf8" stroke-width="2" style="animation-delay:2.58s"/>
+<circle class="halo" cx="616" cy="152" r="6" fill="none" stroke="#38bdf8" stroke-width="1.5" style="animation-delay:3.78s"/>
+<circle class="n" cx="616" cy="152" r="6" fill="#38bdf8" filter="url(#glow)" style="animation-delay:3.38s"/>
+<circle r="3.5" fill="#eafff6" filter="url(#glow)" opacity="0"><animateMotion dur="2.6s" begin="3.78s" repeatCount="indefinite"><mpath xlink:href="#m6"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.6s" begin="3.78s" repeatCount="indefinite"/></circle>
+<g class="lb" style="animation-delay:3.08s"><text x="556.0" y="224" class="o" text-anchor="middle">jaeger-ui</text><text x="556.0" y="240" class="t" text-anchor="middle">copy icon hover fix</text></g>
+<path id="m7" class="bp" pathLength="1" d="M672 152 C690 218 774 218 792 152" fill="none" stroke="#38bdf8" stroke-width="2" style="animation-delay:2.86s"/>
+<circle class="n" cx="672" cy="152" r="4.5" fill="#0a1a15" stroke="#38bdf8" stroke-width="2" style="animation-delay:2.86s"/>
+<circle class="halo" cx="792" cy="152" r="6" fill="none" stroke="#38bdf8" stroke-width="1.5" style="animation-delay:4.06s"/>
+<circle class="n" cx="792" cy="152" r="6" fill="#38bdf8" filter="url(#glow)" style="animation-delay:3.66s"/>
+<circle r="3.5" fill="#eafff6" filter="url(#glow)" opacity="0"><animateMotion dur="2.6s" begin="4.06s" repeatCount="indefinite"><mpath xlink:href="#m7"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.6s" begin="4.06s" repeatCount="indefinite"/></circle>
+<g class="lb" style="animation-delay:3.36s"><text x="732.0" y="224" class="o" text-anchor="middle">circuitverse</text><text x="732.0" y="240" class="t" text-anchor="middle">testbench panel</text></g>
+</svg>
