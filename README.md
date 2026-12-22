@@ -41,7 +41,6 @@ Also contributing to **cBioPortal** and **DataLoom (C2SI)**.
 
 - [Paytm Wallet](https://github.com/byakshat/paytm-project) - digital wallet with P2P transfers and bank on-ramp webhooks. Next.js, Turborepo, Prisma, PostgreSQL, Express.
 - [MegaBlog](https://github.com/byakshat/12MegaBlog) - blog platform with auth and a rich text editor. React, Redux Toolkit, Appwrite, Tailwind CSS.
-- [Journey to Mars](https://github.com/byakshat/journey-to-mars) - scroll-based storytelling page about a mission to Mars. HTML, CSS, JavaScript.
 
 ## Live stats
 
