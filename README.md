@@ -58,4 +58,5 @@ Also contributing to **cBioPortal** and **DataLoom (C2SI)**.
 
 <p>
   <a href="https://www.linkedin.com/in/akshat-singhai-40b06038a"><img src="https://img.shields.io/badge/LinkedIn-050d0b?style=for-the-badge&logo=linkedin&logoColor=2fe6a0" alt="LinkedIn" /></a>
+  <a href="https://x.com/byakshat_"><img src="https://img.shields.io/badge/X-050d0b?style=for-the-badge&logo=x&logoColor=2fe6a0" alt="X" /></a>
 </p>
