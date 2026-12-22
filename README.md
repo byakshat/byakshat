@@ -39,19 +39,19 @@ Also contributing to **cBioPortal** and **DataLoom (C2SI)**.
 
 ## Projects
 
-- [Paytm Wallet](https://github.com/akshatsinghai6682-sketch/paytm-project) - digital wallet with P2P transfers and bank on-ramp webhooks. Next.js, Turborepo, Prisma, PostgreSQL, Express.
-- [MegaBlog](https://github.com/akshatsinghai6682-sketch/12MegaBlog) - blog platform with auth and a rich text editor. React, Redux Toolkit, Appwrite, Tailwind CSS.
-- [Journey to Mars](https://github.com/akshatsinghai6682-sketch/journey-to-mars) - scroll-based storytelling page about a mission to Mars. HTML, CSS, JavaScript.
+- [Paytm Wallet](https://github.com/byakshat/paytm-project) - digital wallet with P2P transfers and bank on-ramp webhooks. Next.js, Turborepo, Prisma, PostgreSQL, Express.
+- [MegaBlog](https://github.com/byakshat/12MegaBlog) - blog platform with auth and a rich text editor. React, Redux Toolkit, Appwrite, Tailwind CSS.
+- [Journey to Mars](https://github.com/byakshat/journey-to-mars) - scroll-based storytelling page about a mission to Mars. HTML, CSS, JavaScript.
 
 ## Live stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=akshatsinghai6682-sketch&show_icons=true&hide_rank=true&bg_color=050d0b&title_color=eafff6&text_color=8dffd0&icon_color=2fe6a0&border_color=2fe6a0" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshatsinghai6682-sketch&layout=compact&hide=python,plpgsql&bg_color=050d0b&title_color=eafff6&text_color=8dffd0&border_color=2fe6a0" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=byakshat&show_icons=true&hide_rank=true&bg_color=050d0b&title_color=eafff6&text_color=8dffd0&icon_color=2fe6a0&border_color=2fe6a0" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=byakshat&layout=compact&hide=python,plpgsql&bg_color=050d0b&title_color=eafff6&text_color=8dffd0&border_color=2fe6a0" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=akshatsinghai6682-sketch&background=050d0b&border=2fe6a0&stroke=2fe6a0&ring=2fe6a0&fire=38bdf8&currStreakNum=eafff6&sideNums=eafff6&currStreakLabel=8dffd0&sideLabels=8dffd0&dates=3f8f74" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=byakshat&background=050d0b&border=2fe6a0&stroke=2fe6a0&ring=2fe6a0&fire=38bdf8&currStreakNum=eafff6&sideNums=eafff6&currStreakLabel=8dffd0&sideLabels=8dffd0&dates=3f8f74" alt="GitHub streak" />
 </p>
 
 ## Connect
