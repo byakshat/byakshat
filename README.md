@@ -41,7 +41,7 @@ Also contributing to **cBioPortal** and **DataLoom (C2SI)**.
 
 - [Paytm Wallet](https://github.com/byakshat/paytm-project) - digital wallet with P2P transfers and bank on-ramp webhooks. Next.js, Turborepo, Prisma, PostgreSQL, Express.
 - [MegaBlog](https://github.com/byakshat/12MegaBlog) - blog platform with auth and a rich text editor. React, Redux Toolkit, Appwrite, Tailwind CSS.
-- [Tempo Music Player](https://github.com/byakshat/spotify-music-player) - music player with shuffle, repeat, search and liked songs. HTML, CSS, JavaScript.
+- [Tempo Music Player](https://github.com/byakshat/tempo-music-player) - music player with shuffle, repeat, search and liked songs. HTML, CSS, JavaScript.
 
 ## Live stats
 
