@@ -42,6 +42,7 @@ Also contributing to **cBioPortal** and **DataLoom (C2SI)**.
 - [Paytm Wallet](https://github.com/byakshat/paytm-project) - digital wallet with P2P transfers and bank on-ramp webhooks. Next.js, Turborepo, Prisma, PostgreSQL, Express.
 - [MegaBlog](https://github.com/byakshat/12MegaBlog) - blog platform with auth and a rich text editor. React, Redux Toolkit, Appwrite, Tailwind CSS.
 - [Tempo Music Player](https://github.com/byakshat/tempo-music-player) - music player with shuffle, repeat, search and liked songs. HTML, CSS, JavaScript.
+- [Journey to Mars](https://github.com/byakshat/journey-to-mars) - one page scroll story from Earth to Mars with a progress bar and fact cards. HTML, CSS, JavaScript.
 
 ## Live stats
 
