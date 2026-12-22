@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Akshat Singhai, open source contributor and web developer" width="100%" />
-
 <img src="./assets/profile-scan.svg" alt="Profile scan: web developer and open source contributor. Merged work in Layer5, Meshery, Jaeger UI and CircuitVerse" width="100%" />
 
 <img src="./assets/pr-flow.svg" alt="Highlighted merged pull requests in Meshery, Layer5, Jaeger UI and CircuitVerse" width="100%" />
